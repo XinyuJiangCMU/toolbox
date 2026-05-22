@@ -1,0 +1,18 @@
+# Audio / video / transcript outputs — these go in the bind-mount dir, not the repo.
+transcripts/
+*.m4a
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.vtt
+
+# Local overrides
+.env
+local/
+
+# Python / shell noise
+__pycache__/
+*.pyc
+.DS_Store
+*.log
